@@ -1,0 +1,49 @@
+{
+  "model_type": "Logistic Regression (class_weight=balanced)",
+  "dataset": "SYNTHETIC demonstration dataset (not real citizens)",
+  "n_samples": 600,
+  "n_features": [
+    "late_payment_history",
+    "tax_amount",
+    "property_type",
+    "zone",
+    "online_payment_ratio"
+  ],
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "train_size": 480,
+  "test_size": 120,
+  "accuracy": 0.8083,
+  "precision_weighted": 0.8141,
+  "recall_weighted": 0.8083,
+  "f1_weighted": 0.8107,
+  "confusion_matrix": {
+    "labels": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "matrix": [
+      [
+        38,
+        9,
+        0
+      ],
+      [
+        7,
+        23,
+        3
+      ],
+      [
+        0,
+        4,
+        36
+      ]
+    ]
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n        High       0.92      0.90      0.91        40\n         Low       0.84      0.81      0.83        47\n      Medium       0.64      0.70      0.67        33\n\n    accuracy                           0.81       120\n   macro avg       0.80      0.80      0.80       120\nweighted avg       0.81      0.81      0.81       120\n",
+  "disclaimer": "Trained on synthetic sample data for academic demonstration only. Use ONLY to prioritise helpful reminders - never to penalise, deny services, or make automated decisions about citizens."
+}
